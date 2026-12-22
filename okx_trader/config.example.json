@@ -1,0 +1,11 @@
+{
+  "environment": "demo",
+  "inst_type": "SWAP",
+  "quote_currency": "USDT",
+  "margin_mode": "isolated",
+  "leverage": "1",
+  "max_positions": 1,
+  "max_risk_usdt": "0.20",
+  "daily_loss_limit_usdt": "0.60",
+  "order_execution_enabled": false
+}
